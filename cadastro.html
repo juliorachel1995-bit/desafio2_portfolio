@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="formulario.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <form>
+        <section class="dados1">
+            <h1>Preencha com seus dados</h1>        
+            <input type="text" name="nome" id="nome" placeholder="Nome" required>
+            <input type="text" name="sobrenome" id="sobrenome" placeholder="Sobrenome" required>
+        
+        </section>
+        <section class="genero">
+            <p>Eu Sou:</p>     
+            <fieldset>
+                <div class="p3">                                                        
+                    <input type="radio" name="gen" id="hcis" value="homem_cis"></input>
+                    <label for="hcis">Homem Cis</label>
+                </div>   
+                <div class="p3">                                         
+                    <input type="radio" name="gen" id="mcis" value="mulher_cis"></input>
+                    <label for="mcis">Mulher cis</label>
+                </div>
+                <div class="p3">
+                    <input type="radio" name="gen" id="ht" value="homem_trans"></input>
+                    <label for="ht">Homem Trans</label>
+                </div>
+                <div class="p3">
+                    <input type="radio" name="gen" id="mt" value="mulher-trans"></input>
+                    <label for="mt">Mulher Trans</label>
+                </div>
+                <div class="p3"> 
+                    <input type="radio" name="gen" id="nb" value="nao_binario"></input>
+                    <label for="nb">Não Binário</label>
+                </div>  
+                </fieldset>                            
+        </section>
+        <section class="idade">
+            <label for="age">Data de Nascimento:</label>
+            <input type="date" name="age" id="age" required>
+        </section>
+        <section class="adr">
+            <input type="email" name="email" id="email" placeholder="Digite o E-mail" required>
+            <input type="email" name="rptemail" id="rptemail" placeholder="Digite o E-mail novamente" required>
+            <input type="password" name="senha" id="senha" placeholder="Digite a Senha" required>
+            <input type="password" name="rptsenha" id="rptsenha" placeholder="Digite a Senha novamente" required>
+        </section>
+        <button type="submit">Enviar</button>
+    </form>
+    <div class="voltar">
+        <a href="index.html">Voltar</a>
+    </div>
+</body>
+</html>
